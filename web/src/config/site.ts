@@ -12,13 +12,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    kitty: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    kitty: "0x08ff747072f467EFE4CfC39bdC07CE4670940135" as `0x${string}` | "",
+    feeVault: "0x0cF691e9474f2e0b2DC6d85081cB476F0A89494e" as `0x${string}` | "",
     /** The $KITTY token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Kitty was deployed at. */
-  deployBlock: 0,
+  deployBlock: 20249471,
 
   /** ElyNames on Elysium, for typing wallets as name.ely and showing names next to wallets. */
   elyNames: {

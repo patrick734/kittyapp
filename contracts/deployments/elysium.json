@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 20249471,
+  "owner": "0x4AE944560F24f46F6CFb34A6A350C9D76C786730",
+  "treasury": "0x4AE944560F24f46F6CFb34A6A350C9D76C786730",
+  "feeBps": 50,
+  "KittyFeeVault": "0x0cF691e9474f2e0b2DC6d85081cB476F0A89494e",
+  "Kitty": "0x08ff747072f467EFE4CfC39bdC07CE4670940135",
+  "token": ""
+}
